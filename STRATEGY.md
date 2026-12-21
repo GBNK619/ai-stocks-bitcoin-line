@@ -6,3 +6,5 @@
 - Uses a memorable contrast — compounding on one side, waiting for a bigger wallet on the other — that is easy to repeat and hard to confuse with a hedge.
 - Keeps the wording tight and concrete, with a time frame, a mechanism, and a punchline all inside a single line.
 - Avoids price targets and ticker-picking, which would date quickly; the argument stays about how each asset generates its return over the year.
+
+Validated locally before submission.
